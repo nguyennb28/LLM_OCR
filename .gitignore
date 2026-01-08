@@ -1,0 +1,5 @@
+VAT-Sources/
+env/
+*.rar
+*.pdf
+.ipynb_checkpoints/
